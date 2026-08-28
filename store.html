@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07090d">
+  <meta name="description" content="Vision SMP rank store and perk comparison.">
+  <title>Store | Vision SMP</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="nav-wrap">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">V</span>
+      <span data-server-name>Vision SMP</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="store.html">Store</a>
+      <a href="leaderboards.html">Leaderboards</a>
+      <a href="rules.html">Rules</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <a class="btn btn-discord" data-discord-link href="https://discord.gg/mpwBWkPQ7R" target="_blank" rel="noopener">Discord</a>
+  </div>
+</div>
+
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Store</span>
+      <h1 style="font-size:clamp(2.8rem,6vw,5.4rem);margin-top:16px">Vision SMP Ranks</h1>
+      <p>Rank prices and Tebex package links are intentionally controlled from one file: <code>js/content.js</code>.</p>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container">
+      <div class="rank-grid" id="rank-grid"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Compare</span>
+          <h2 style="margin-top:12px">Rank limits</h2>
+        </div>
+        <p>These defaults match the current Vision SMP plugin configuration and can be changed later.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Rank</th>
+              <th>Homes</th>
+              <th>AH Slots</th>
+              <th>Order Slots</th>
+              <th>Ender Chest</th>
+              <th>Price</th>
+            </tr>
+          </thead>
+          <tbody id="rank-compare-body"></tbody>
+        </table>
+      </div>
+
+      <p class="notice" style="margin-top:20px">
+        Before launch, add the final Tebex package URLs and prices in <code>js/content.js</code>.
+      </p>
+    </div>
+  </section>
+</main>
+
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <strong data-server-name>Vision SMP</strong><br>
+      <span>© <span data-year></span> Vision SMP. Not affiliated with Mojang or Microsoft.</span>
+    </div>
+    <div class="footer-links">
+      <a href="rules.html">Rules</a>
+      <a href="support.html">Support</a>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="refunds.html">Refunds</a>
+    </div>
+  </div>
+</footer>
+<script src="js/content.js"></script>
+<script src="js/site.js"></script>
+
+</body>
+</html>
